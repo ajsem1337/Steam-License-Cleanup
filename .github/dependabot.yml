@@ -4,8 +4,15 @@ updates:
   directory: /
   schedule:
     interval: weekly
+  groups:
+    npm:
+      patterns: ['*']
+      update-types: [minor, patch]
   versioning-strategy: increase
 - package-ecosystem: github-actions
   directory: /
   schedule:
     interval: weekly
+  groups:
+    github-actions:
+      patterns: ['*']
