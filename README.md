@@ -1,6 +1,7 @@
 # Steam License Cleanup 2.0
 
 ![Made with AI](https://raw.githubusercontent.com/ajsem1337/ajsem1337/main/assets/made-with-ai.svg)
+[![CI](https://img.shields.io/github/actions/workflow/status/ajsem1337/Steam-License-Cleanup/tests.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=F2C9DC&label=CI&labelColor=161B22)](https://github.com/ajsem1337/Steam-License-Cleanup/actions/workflows/tests.yml)
 
 A userscript for reviewing and removing unwanted free Steam licenses from your [account licenses page](https://store.steampowered.com/account/licenses/).
 
