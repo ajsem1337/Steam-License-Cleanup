@@ -1,4 +1,4 @@
-# Steam License Cleanup 2.0
+# Steam License Cleanup
 
 ![Made with AI](https://raw.githubusercontent.com/ajsem1337/ajsem1337/main/assets/made-with-ai.svg)
 [![CI](https://img.shields.io/github/actions/workflow/status/ajsem1337/Steam-License-Cleanup/tests.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=F2C9DC&label=CI&labelColor=161B22)](https://github.com/ajsem1337/Steam-License-Cleanup/actions/workflows/tests.yml)
@@ -22,29 +22,13 @@ A userscript for reviewing and removing unwanted free Steam licenses from your
 3. Optionally set dates, or add names to keep under **Keep matching licenses**.
 4. Click **Scan licenses**, review the results, then click **Remove Selected** and confirm.
 
-Keep the tab open during cleanup. There is no undo, so check the selection first.
+**There is no undo**, so check the selection first. Keep the tab open during cleanup.
 
-The [usage guide](docs/usage.md) covers the `appcache` locations, how licenses are selected, rate
-limits and errors. Report problems in [Issues](https://github.com/ajsem1337/Steam-License-Cleanup/issues).
+`appcache` locations, how licenses are selected, rate limits and errors: [usage](docs/usage.md).
 
-## Development
+## License
 
-Needs the Node.js version from `package.json`. Edit `src/`; the installable userscript is generated.
-
-```sh
-npm ci
-npm run build
-npm run check
-npm test
-```
-
-More in [development](docs/development.md). Changes: [CHANGELOG.md](CHANGELOG.md).
-
-## Credits and license
-
-Based on [PatrickJnr/Steam-License-Cleanup](https://github.com/PatrickJnr/Steam-License-Cleanup), with contributions credited to @retvil, @TCNOco, @RavenStryker, and @KAURkulaator.
-
-[MIT License](LICENSE).
+MIT: [LICENSE](LICENSE). Based on [PatrickJnr/Steam-License-Cleanup](https://github.com/PatrickJnr/Steam-License-Cleanup), with contributions credited to @retvil, @TCNOco, @RavenStryker and @KAURkulaator.
 
 ---
 
